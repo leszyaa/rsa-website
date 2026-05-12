@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>RSA Verfahren | alessia's</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">RSA</div>
+
+    <ul>
+      <li><a href="#about">Über RSA</a></li>
+      <li><a href="#how">Funktionsweise</a></li>
+      <li><a href="#security">Sicherheit</a></li>
+      <li><a href="#future">Zukunft</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+
+    <div class="hero-text">
+
+      <h1>Das RSA-Verfahren</h1>
+
+      <p>
+        Moderne asymmetrische Verschlüsselung
+        einfach und professionell erklärt.
+      </p>
+
+      <button onclick="scrollPage()">
+        Mehr entdecken
+      </button>
+
+    </div>
+
+  </header>
+
+  <section class="section" id="about">
+
+    <div class="section-left">
+      <h2>Was ist RSA?</h2>
+
+      <p>
+        RSA ist eines der wichtigsten
+        Verschlüsselungsverfahren der Welt.
+      </p>
+
+      <button class="toggle-btn">
+        Informationen anzeigen
+      </button>
+
+      <div class="hidden-content">
+
+        <p>
+          RSA wurde 1977 entwickelt von:
+        </p>
+
+        <ul>
+          <li>Ron Rivest</li>
+          <li>Adi Shamir</li>
+          <li>Leonard Adleman</li>
+        </ul>
+
+        <p>
+          Das Verfahren wird heute weltweit
+          für sichere Kommunikation verwendet.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="section-right">
+
+      <div class="card">
+        <h3>HTTPS</h3>
+      </div>
+
+      <div class="card">
+        <h3>Online Banking</h3>
+      </div>
+
+      <div class="card">
+        <h3>VPN</h3>
+      </div>
+
+      <div class="card">
+        <h3>Digitale Signaturen</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="dark-section" id="how">
+
+    <h2>Wie funktioniert RSA?</h2>
+
+    <div class="steps">
+
+      <div class="step-card">
+        <h3>1. Primzahlen</h3>
+        <p>p = 11 | q = 3</p>
+      </div>
+
+      <div class="step-card">
+        <h3>2. Multiplikation</h3>
+        <p>n = p · q</p>
+      </div>
+
+      <div class="step-card">
+        <h3>3. Euler Funktion</h3>
+        <p>φ(n)=(p−1)(q−1)</p>
+      </div>
+
+      <div class="step-card">
+        <h3>4. Öffentlicher Schlüssel</h3>
+        <p>(33,3)</p>
+      </div>
+
+      <div class="step-card">
+        <h3>5. Privater Schlüssel</h3>
+        <p>(33,7)</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="security">
+
+    <div class="section-left">
+
+      <h2>Warum ist RSA sicher?</h2>
+
+      <p>
+        Die Sicherheit basiert auf der
+        schwierigen Primfaktorzerlegung.
+      </p>
+
+      <button class="toggle-btn">
+        Mehr anzeigen
+      </button>
+
+      <div class="hidden-content">
+
+        <ul>
+          <li>2048 Bit → Standard</li>
+          <li>3072 Bit → Sehr sicher</li>
+          <li>4096 Bit → Extrem sicher</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="section-right">
+
+      <div class="big-number">
+        2048
+        <span>Bit Sicherheit</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="dark-section" id="future">
+
+    <h2>RSA und die Zukunft</h2>
+
+    <p class="center-text">
+      Quantencomputer könnten RSA in Zukunft gefährden.
+      Deshalb entwickelt man neue Verfahren wie:
+    </p>
+
+    <div class="future-grid">
+
+      <div class="future-card">
+        Kyber
+      </div>
+
+      <div class="future-card">
+        Dilithium
+      </div>
+
+    </div>
+
+  </section>
+  
+  <section class="card">
+  <h2>🔐 RSA Mini-Spiel</h2>
+
+  <p>Gib eine Zahl ein und sie wird mit RSA verschlüsselt und entschlüsselt.</p>
+
+  <div class="game-box">
+
+    <label>Zahl eingeben (0–25):</label>
+    <input type="number" id="inputNumber" placeholder="z.B. 7">
+
+    <button onclick="encryptRSA()">Verschlüsseln</button>
+
+    <div class="result" id="resultBox"></div>
+
+  </div>
+</section>
+
+  <footer>
+  © 2026 RSA – Alessia's
+</footer>
+
+</body>
+</html>
